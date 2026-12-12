@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Original Author": "Paul Stockwell",
+                "Original Website": "https://www.pling.com/p/1213573",
+                "Ported to Plasma 6": "mrmaire",
+                "Email": "maire.nunez@gmail.com",
+                "Name": "mrmaire"
+            }
+        ],
+        "Category": "",
+        "Description": "Original Paul Stockwell Oxygen Future Splashscreen ported to Plasma 6",
+        "Id": "Oxygen-Future-Plasma6",
+        "License": "GPLv3",
+        "Name": "Oxygen Future Plasma 6",
+        "Website": ""
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+    "X-Plasma-APIVersion": "2"
+}
+

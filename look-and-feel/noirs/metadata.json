@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "coolbob478@gmail.com",
+                "Name": "selivys"
+            }
+        ],
+        "Description": "asdfsad",
+        "Id": "noirs",
+        "License": "LGPL 2.1+",
+        "Name": "noirs",
+        "Website": "https://search.brave.com/ask?q=tell+me+how+to+setu+up+and+use+the+2nd+option&source=quick-answer-followup&conversation=09e971ea1413a7433dec966dae6068625211"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "default"
+}

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "coolbob478@gmail.com",
+                "Name": "selicys"
+            }
+        ],
+        "Description": "its noir",
+        "Id": "Noir",
+        "License": "LGPL 2.1+",
+        "Name": "Noir",
+        "Website": "https://github.com/ameliafartmaster"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "default"
+}
